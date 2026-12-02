@@ -112,3 +112,22 @@ Para estimar el valor de cada hora de trabajo académico usamos la equivalencia 
 | v0.9 | 01/12/2026 | 112 | Elaboración del manual de usuario. |
 | v1.0 | 01/12/2026 | 112 | Publicación de la versión final del software en GitHub. |
 | v1.1 | 01/12/2026 | 112 | Integración del manual de usuario en la carpeta .Docs del algoritmo del proyecto. |
+
+## Código fuente
+
+El código del programa se encuentra en la carpeta [src](src/) en la rama Algoritmos.
+
+## Manual de usuario
+
+Consultar el [Manual de usuario](docs/Manual_de_usuario.md) en la rama Algoritmos.
+
+## Ejecución del programa
+
+Para instalar las dependencias:
+
+    python -m pip install -r requirements.txt
+
+Para ejecutar el programa:
+
+    python src/main.py
+
