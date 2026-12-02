@@ -86,7 +86,7 @@ Este proyecto se distribuye bajo la **Licencia MIT**. Ver el archivo [`LICENSE`]
 - 7 **Generación del radicado:** Crear el comprobante en formato TXT con el formato ASCII de 120 caracteres y la informacion requerida.
 - 8 **Desarrollo de estadísticas:** Implementar el promedio de días de respuesta y las cinco estadísticas adicionales selecionadas por el equipo.
 - 9 **Pruebas e integración:** Realizar pruebas de funcionamiento, detectar errores, verificar las validaciones e integrar todos los modulos.
-- 10 **Documentación y organización final:** Elaborar la documentación, organizar las carpetas del proyecto t preparar el repositorio de GitHub.  
+- 10 **Documentación y organización final:** Elaborar la documentación, organizar las carpetas del proyecto y preparar el repositorio de GitHub.  
 
 ### Cronograma
 
@@ -104,10 +104,10 @@ Para estimar el valor de cada hora de trabajo académico usamos la equivalencia 
 | v0.1 | 11/08/2026 | 0 | Creación del repositorio y establecimiento de la licencia MIT. |
 | v0.2 | 31/08/2026 | 20 | Elaboración de las actas del proyecto. |
 | v0.3 | 27/09/2026 | 47 | Definición de requisitos, objetivos, identidad del proyecto, presupuesto y cronograma. |
-| v0.4 | 01/12/2026 | 112 | Desarrollo del registro y las validaciones de PQRS. |
-| v0.5 | 01/12/2026 | 112 | Implementación de la gestión de tiempos, estados, archivos planos y comprobantes. |
-| v0.6 | 01/12/2026 | 112 | Integración de los módulos y creación del menú principal. |
-| v0.7 | 01/12/2026 | 112 | Implementación de consultas, estadísticas y cambios de estado. |
+| v0.4 | 27/11/2026 | 112 | Desarrollo del registro y las validaciones de PQRS. |
+| v0.5 | 29/11/2026 | 112 | Implementación de la gestión de tiempos, estados, archivos planos y comprobantes. |
+| v0.6 | 29/11/2026 | 112 | Integración de los módulos y creación del menú principal. |
+| v0.7 | 30/12/2026 | 112 | Implementación de consultas, estadísticas y cambios de estado. |
 | v0.8 | 01/12/2026 | 112 | Organización del código, pruebas de funcionamiento y ajustes finales. |
 | v0.9 | 01/12/2026 | 112 | Elaboración del manual de usuario. |
 | v1.0 | 01/12/2026 | 112 | Publicación de la versión final del software en GitHub. |
