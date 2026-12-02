@@ -107,7 +107,8 @@ Para estimar el valor de cada hora de trabajo académico usamos la equivalencia 
 | v0.4 | 27/11/2026 | 112 | Desarrollo del registro y las validaciones de PQRS. |
 | v0.5 | 29/11/2026 | 112 | Implementación de la gestión de tiempos, estados, archivos planos y comprobantes. |
 | v0.6 | 29/11/2026 | 112 | Integración de los módulos y creación del menú principal. |
-| v0.7 | 30/12/2026 | 112 | Implementación de consultas, estadísticas y cambios de estado. |
+| v0.7 | 30/11/2026 | 112 | Implementación de consultas, estadísticas y cambios de estado. |
 | v0.8 | 01/12/2026 | 112 | Organización del código, pruebas de funcionamiento y ajustes finales. |
 | v0.9 | 01/12/2026 | 112 | Elaboración del manual de usuario. |
 | v1.0 | 01/12/2026 | 112 | Publicación de la versión final del software en GitHub. |
+| v1.1 | 01/12/2026 | 112 | Integración del manual de usuario en la carpeta .Docs del algoritmo del proyecto. |
