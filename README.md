@@ -115,11 +115,11 @@ Para estimar el valor de cada hora de trabajo académico usamos la equivalencia 
 
 ## Código fuente
 
-El código del programa se encuentra en la carpeta [src](src/) en la rama Algoritmos.
+El código del programa se encuentra en la carpeta [src], encontrado en la rama Algoritmos.
 
 ## Manual de usuario
 
-Consultar el [Manual de usuario](docs/Manual_de_usuario.md) en la rama Algoritmos.
+Consultar el [Manual de usuario], encontrado en la rama Algoritmos.
 
 ## Ejecución del programa
 
